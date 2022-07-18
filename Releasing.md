@@ -1,6 +1,6 @@
 ```
 #on linux x86, with docker
-#manually patch the makefile to add darwin/arm64/v8 to the build args for 
+#manually patch the makefile to add darwin/arm64/v8 to the build args for build-reproducible
 
 
 tagtobuild=agoric-upgrade-6
