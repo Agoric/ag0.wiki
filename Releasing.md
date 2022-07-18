@@ -1,5 +1,6 @@
 ```
 #on linux x86, with docker
+#manually patch cosmossdk/rbuilder with tendermintdev/rbuilder if necessary
 
 tagtobuild=agoric-upgrade-6
 VERSION=$tagtobuild make distclean build-reproducible
